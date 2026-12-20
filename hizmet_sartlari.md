@@ -2,8 +2,8 @@
 
 **Son Güncelleme Tarihi:** 20 Aralık 2026  
 **Uygulama Adı:** Risale-i Kudsiyye  
-**Geliştirici:** [Geliştirici Adı / Kuruluş Adı]  
-**İletişim:** [E-posta Adresiniz]
+**Geliştirici:** Mustafa Candemiş 
+**İletişim:**mustafacandemisa@gmail.com
 
 Lütfen **Risale-i Kudsiyye** mobil uygulamasını (“Uygulama”) indirmeden, kurmadan veya kullanmadan önce bu Hizmet Şartlarını dikkatlice okuyunuz. Uygulamayı kullanarak bu şartları kabul etmiş sayılırsınız.
 
@@ -19,8 +19,8 @@ Uygulamayı kullanırken aşağıdaki kurallara uymayı kabul edersiniz:
 - Uygulamanın çalışmasını aksatacak, aşırı yük bindirecek veya güvenliğini tehlikeye atacak faaliyetlerde bulunmamak.
 
 ## 3. Fikri Mülkiyet ve İçerik Hakları
-- Uygulamanın arayüz tasarımı, yazılım kodu, simgeleri, düzenlemeleri ve teknik bileşenleri aksi belirtilmedikçe **[Geliştirici Adı / Kuruluş Adı]**’na aittir.
-- Uygulama içerisinde yer alan klasik/tarihî eser metinleri, dijital okuma kolaylığı sağlamak amacıyla sunulmaktadır. Bu metinlerin veya varsa üçüncü taraf kaynak/şerh içeriklerinin haklarına ilişkin bir bildirimde bulunmak isterseniz lütfen **[E-posta Adresiniz]** adresi üzerinden bizimle iletişime geçiniz.
+- Uygulamanın arayüz tasarımı, yazılım kodu, simgeleri, düzenlemeleri ve teknik bileşenleri aksi belirtilmedikçe **Mustafa Candemiş**’e aittir.
+- Uygulama içerisinde yer alan klasik/tarihî eser metinleri, dijital okuma kolaylığı sağlamak amacıyla sunulmaktadır. Bu metinlerin veya varsa üçüncü taraf kaynak/şerh içeriklerinin haklarına ilişkin bir bildirimde bulunmak isterseniz lütfen **mustafacandemisa@gmail.com** adresi üzerinden bizimle iletişime geçiniz.
 
 ## 4. Üçüncü Taraf Hizmetler ve Bağlantılar
 Uygulama; Google Play Hizmetleri gibi üçüncü taraf platform altyapılarını veya harici bağlantıları (ör. web sitesi, sosyal medya, iletişim bağlantıları) içerebilir. Bu üçüncü taraf hizmetlerin kendi kullanım şartları ve gizlilik politikaları geçerlidir; geliştirici bu dış sitelerin veya hizmetlerin içeriklerinden sorumlu değildir.
@@ -41,6 +41,6 @@ Bu Hizmet Şartları zaman zaman güncellenebilir. Güncellenen metin bu GitHub 
 ## 9. İletişim
 Bu Hizmet Şartları hakkında soru, görüş, öneri veya içerik bildirimleriniz için bizimle aşağıdaki adresten iletişime geçebilirsiniz:
 
-- **Geliştirici:** [Geliştirici Adı / Kuruluş Adı]
-- **E-posta:** [E-posta Adresiniz]
+- **Geliştirici:** Mustafa Candemiş
+- **E-posta:** mustafacandemisa@gmail.com
 - **GitHub Sayfası:** [GitHub Repo veya Pages URL]
