@@ -2,8 +2,8 @@
 
 **Son Güncelleme Tarihi:** 20 Aralık 2026  
 **Uygulama Adı:** Risale-i Kudsiyye  
-**Geliştirici:** [Geliştirici Adı / Kuruluş Adı]  
-**İletişim:** [E-posta Adresiniz]
+**Geliştirici:** Mustafa Candemiş  
+**İletişim:** mustafacandemisa@gmail.com
 
 Bu Gizlilik Politikası, **Risale-i Kudsiyye** mobil uygulamasını (“Uygulama”) kullandığınızda bilgilerinizin nasıl işlendiğini ve korunduğunu açıklamaktadır. Uygulamayı kullanarak bu politikada belirtilen esasları kabul etmiş sayılırsınız.
 
@@ -31,6 +31,6 @@ Bu Gizlilik Politikası gerektiğinde güncellenebilir. Yapılan değişiklikler
 ## 7. İletişim
 Gizlilik Politikamız veya uygulama hakkında her türlü soru, görüş ve talebiniz için bizimle iletişime geçebilirsiniz:
 
-- **Geliştirici:** [Geliştirici Adı / Kuruluş Adı]
-- **E-posta:** [E-posta Adresiniz]
+- **Geliştirici:** Mustafa Candemiş
+- **E-posta:** mustafacandemisa@gmail.com
 - **GitHub Sayfası:** [GitHub Repo veya Pages URL]
